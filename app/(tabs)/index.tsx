@@ -1,5 +1,6 @@
 import { createHomeStyles } from "@/assets/styles/home.styles";
 import Header from "@/component/Header";
+import TodoInput from "@/component/TodoInput";
 import useTheme from "@/hooks/useTheme";
 import { LinearGradient } from "expo-linear-gradient";
 import { StatusBar, Text, TouchableOpacity } from "react-native";
@@ -14,6 +15,7 @@ export default function Index() {
       <StatusBar barStyle= {colors.statusBarStyle}></StatusBar>
       <SafeAreaView style={homeStyles.safeArea}>
         <Header />
+        <TodoInput />
         <TouchableOpacity onPress={toggleDarkMode}>
           <Text>Touch to change mode</Text>
         </TouchableOpacity>
