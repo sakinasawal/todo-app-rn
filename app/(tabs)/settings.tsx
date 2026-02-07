@@ -1,4 +1,5 @@
 import { createSettingsStyles } from '@/assets/styles/settings.styles';
+import DangerZone from '@/component/DangerZone';
 import Preferences from '@/component/Preferences';
 import ProgressStats from '@/component/ProgressStats';
 import useTheme from '@/hooks/useTheme';
@@ -28,8 +29,14 @@ const SettingsScreen = () => {
           style={settingsStyles.scrollView}
           contentContainerStyle={settingsStyles.content}
           showsVerticalScrollIndicator={false}>
+          {/* PROGRESS STATS */}
           <ProgressStats />
+
+          {/* PREFERENCES */}
           <Preferences />
+
+          {/* DANGERZONE */}
+          <DangerZone />
         </ScrollView>
       </SafeAreaView>
     </LinearGradient>

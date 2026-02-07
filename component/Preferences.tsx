@@ -49,6 +49,23 @@ const Prefrences = () => {
         />
       </View>
 
+      {/* AUTO-SYNC */}
+      <View style={settingsStyles.settingItem}>
+        <View style={settingsStyles.settingLeft}>
+          <LinearGradient colors={colors.gradients.success} style={settingsStyles.settingIcon}>
+            <Ionicons name="notifications" size={18} color="#fff" />
+          </LinearGradient>
+          <Text style={settingsStyles.settingText}>Auto Sync</Text>
+        </View>
+        <Switch
+          value={isAutoSync}
+          onValueChange={() => setIsAutoSync(!isAutoSync)}
+          thumbColor={"#fff"}
+          trackColor={{ false: colors.border, true: colors.success }}
+          ios_backgroundColor={colors.border}
+        />
+      </View>
+
     </LinearGradient>
   )
 }
